@@ -14,7 +14,7 @@
     "own_wallets_version": 12,
     "external_buyers_version": 2
   },
-  "generated_at": "2026-12-03T20:59:14.362Z",
+  "generated_at": "2026-12-04T10:39:17.136Z",
   "sources": {
     "page": "ok",
     "sol_usd": "ok",
@@ -132,8 +132,8 @@
         "seller_fee_usd": 0,
         "seller_fee_usd_per_tx": 0,
         "seller_fee_rate": 0,
-        "facilitator_fee_usd": 0.000683,
-        "facilitator_fee_rate": 0.1366,
+        "facilitator_fee_usd": 0.000687,
+        "facilitator_fee_rate": 0.1374,
         "fee_by_payer": {
           "seller": {
             "txs": 0,
@@ -143,7 +143,7 @@
           "facilitator": {
             "txs": 1,
             "lamports": 10001,
-            "usd": 0.000683
+            "usd": 0.000687
           },
           "buyer": {
             "txs": 0,
@@ -336,14 +336,14 @@
           "amount_atomic": "5000",
           "fee_lamports": 10001,
           "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-          "sol_usd": 68.34,
+          "sol_usd": 68.68,
           "fee_payer_role": "facilitator",
           "product": "other",
           "product_source": "amount"
         }
       ],
       "sol_usd": {
-        "usd": 68.34,
+        "usd": 68.68,
         "source": "binance SOLUSDC 1d close (UTC)"
       },
       "seller_log": [],
