@@ -1,0 +1,488 @@
+{
+  "schema_version": 2,
+  "schema": 3,
+  "date": "2026-12-11",
+  "timezone": "Asia/Tokyo",
+  "window_utc": [
+    "2026-12-10T15:00:00.000Z",
+    "2026-12-11T15:00:00.000Z"
+  ],
+  "period": null,
+  "period_phase": "post_period",
+  "price_check": "no_period",
+  "classification": {
+    "own_wallets_version": 12,
+    "external_buyers_version": 2
+  },
+  "generated_at": "2026-12-12T11:02:27.529Z",
+  "sources": {
+    "page": "ok",
+    "sol_usd": "ok",
+    "usdc_chain": "ok",
+    "gateway_log": "ok",
+    "aa_runs": "ok",
+    "seller_log": "ok",
+    "stripe": "missing",
+    "stripe_csv": "not_found",
+    "nvm_api": "not_configured",
+    "latency_probe": "ok"
+  },
+  "page": {
+    "date": "2026-12-11",
+    "views": 0,
+    "opens": {
+      "usdc": 0,
+      "card": 0
+    }
+  },
+  "by_class": {
+    "external": {
+      "usdc": {
+        "jin_contracts_min": 0,
+        "jin_contracts_max": 0,
+        "unresolved": 0,
+        "by_product": {
+          "jin_movers": 0,
+          "jin_series": 0,
+          "unresolved": 0,
+          "osd": 0,
+          "other": 0
+        },
+        "jin_buyers_min": 0,
+        "jin_buyers_max": 0,
+        "jin_revenue_usd_min": 0,
+        "jin_revenue_usd_max": 0,
+        "payto_inflows": 0,
+        "payto_revenue_usd": 0,
+        "seller_fee_usd": 0,
+        "seller_fee_usd_per_tx": null,
+        "seller_fee_rate": null,
+        "facilitator_fee_usd": 0,
+        "facilitator_fee_rate": null,
+        "fee_by_payer": {
+          "seller": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          },
+          "facilitator": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          },
+          "buyer": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          },
+          "other": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          }
+        },
+        "days_to_settlement": null
+      },
+      "card": {
+        "calls": 0,
+        "calls_products": [
+          "jin_series"
+        ],
+        "calls_by_product": {},
+        "uses_credits": 0,
+        "buyers": 0,
+        "failures": {},
+        "settle_failed": 0,
+        "auto_topups": 0,
+        "plan_purchases": null,
+        "stripe_topups": null,
+        "plan_purchases_source": "stripe",
+        "plan_purchases_stripe": null,
+        "plan_purchases_nvm_events": null,
+        "revenue_usd": null,
+        "card_fee_usd": null,
+        "card_fee_usd_per_contract": null,
+        "fee_rate": null,
+        "days_to_payout_median": null,
+        "payouts_pending": null,
+        "gateway_latency_ms_p50": null,
+        "gateway_latency_ms_p90": null,
+        "upstream_latency_ms_p50": null,
+        "upstream_latency_ms_p90": null
+      }
+    },
+    "unclassified": {
+      "usdc": {
+        "jin_contracts_min": 0,
+        "jin_contracts_max": 0,
+        "unresolved": 0,
+        "by_product": {
+          "jin_movers": 0,
+          "jin_series": 0,
+          "unresolved": 0,
+          "osd": 3,
+          "other": 3
+        },
+        "jin_buyers_min": 0,
+        "jin_buyers_max": 0,
+        "jin_revenue_usd_min": 0,
+        "jin_revenue_usd_max": 0,
+        "payto_inflows": 6,
+        "payto_revenue_usd": 0.027,
+        "seller_fee_usd": 0,
+        "seller_fee_usd_per_tx": 0,
+        "seller_fee_rate": 0,
+        "facilitator_fee_usd": 0.003438,
+        "facilitator_fee_rate": 0.1273,
+        "fee_by_payer": {
+          "seller": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          },
+          "facilitator": {
+            "txs": 6,
+            "lamports": 60006,
+            "usd": 0.003438
+          },
+          "buyer": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          },
+          "other": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          }
+        },
+        "days_to_settlement": 0
+      },
+      "card": {
+        "calls": 0,
+        "calls_products": [
+          "jin_series"
+        ],
+        "calls_by_product": {},
+        "uses_credits": 0,
+        "buyers": 0,
+        "failures": {},
+        "settle_failed": 0,
+        "auto_topups": 0,
+        "plan_purchases": null,
+        "stripe_topups": null,
+        "plan_purchases_source": "stripe",
+        "plan_purchases_stripe": null,
+        "plan_purchases_nvm_events": null,
+        "revenue_usd": null,
+        "card_fee_usd": null,
+        "card_fee_usd_per_contract": null,
+        "fee_rate": null,
+        "days_to_payout_median": null,
+        "payouts_pending": null,
+        "gateway_latency_ms_p50": null,
+        "gateway_latency_ms_p90": null,
+        "upstream_latency_ms_p50": null,
+        "upstream_latency_ms_p90": null
+      }
+    },
+    "own": {
+      "usdc": {
+        "jin_contracts_min": 1,
+        "jin_contracts_max": 1,
+        "unresolved": 0,
+        "by_product": {
+          "jin_movers": 1,
+          "jin_series": 0,
+          "unresolved": 0,
+          "osd": 0,
+          "other": 0
+        },
+        "jin_buyers_min": 1,
+        "jin_buyers_max": 1,
+        "jin_revenue_usd_min": 0.02,
+        "jin_revenue_usd_max": 0.02,
+        "payto_inflows": 1,
+        "payto_revenue_usd": 0.02,
+        "seller_fee_usd": 0,
+        "seller_fee_usd_per_tx": 0,
+        "seller_fee_rate": 0,
+        "facilitator_fee_usd": 0.000573,
+        "facilitator_fee_rate": 0.0287,
+        "fee_by_payer": {
+          "seller": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          },
+          "facilitator": {
+            "txs": 1,
+            "lamports": 10001,
+            "usd": 0.000573
+          },
+          "buyer": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          },
+          "other": {
+            "txs": 0,
+            "lamports": 0,
+            "usd": 0
+          }
+        },
+        "days_to_settlement": 0
+      },
+      "card": {
+        "calls": 0,
+        "calls_products": [
+          "jin_series"
+        ],
+        "calls_by_product": {},
+        "uses_credits": 0,
+        "buyers": 0,
+        "failures": {},
+        "settle_failed": 0,
+        "auto_topups": 0,
+        "plan_purchases": null,
+        "stripe_topups": null,
+        "plan_purchases_source": "stripe",
+        "plan_purchases_stripe": null,
+        "plan_purchases_nvm_events": null,
+        "revenue_usd": null,
+        "card_fee_usd": null,
+        "card_fee_usd_per_contract": null,
+        "fee_rate": null,
+        "days_to_payout_median": null,
+        "payouts_pending": null,
+        "gateway_latency_ms_p50": null,
+        "gateway_latency_ms_p90": null,
+        "upstream_latency_ms_p50": null,
+        "upstream_latency_ms_p90": null
+      }
+    }
+  },
+  "parties": {
+    "usdc": [
+      {
+        "id": "3eFBBizUyY8cRknjvMvgGuNGxAwwc2fY37crDzJtFvcx",
+        "class": "unclassified",
+        "count": 5
+      },
+      {
+        "id": "7PVToVBASYgo7c7BfqdditPgud1xnDrSpCgCBaQyL6tY",
+        "class": "own",
+        "count": 1
+      },
+      {
+        "id": "EA4HvnPVhnatfuUu2PMhpN3hGA96eSQ3nJGXCF63YeTp",
+        "class": "unclassified",
+        "count": 1
+      }
+    ],
+    "card_payers": []
+  },
+  "latency": {
+    "usdc": {
+      "runs": 0,
+      "ok": 0,
+      "skipped": 1,
+      "total_ms_p50": null,
+      "total_ms_p90": null,
+      "first_402_ms_median": null,
+      "sign_ms_median": null,
+      "paid_request_ms_median": null
+    },
+    "card": {
+      "runs": 0,
+      "ok": 0,
+      "skipped": 0,
+      "total_ms_p50": null,
+      "total_ms_p90": null,
+      "first_402_ms_median": null,
+      "sign_ms_median": null,
+      "paid_request_ms_median": null
+    }
+  },
+  "card_gateway_latency": {
+    "n": 0,
+    "total_ms_p50": null,
+    "total_ms_p90": null,
+    "upstream_ms_p50": null,
+    "upstream_ms_p90": null
+  },
+  "gateway_upstream": {
+    "chain_payments": 0,
+    "by_product": {},
+    "log_calls_ok": 0,
+    "log_settle_failed": 0,
+    "log_ok_by_product": {},
+    "log_settle_failed_by_product": {},
+    "chain_not_in_log": 0,
+    "known_gap": null
+  },
+  "nvm_reconcile_incl_own": null,
+  "detail": {
+    "window_utc": [
+      "2026-12-10T15:00:00.000Z",
+      "2026-12-11T15:00:00.000Z"
+    ],
+    "page": {
+      "date": "2026-12-11",
+      "views": 0,
+      "opens": {
+        "usdc": 0,
+        "card": 0
+      }
+    },
+    "usdc": {
+      "payments": [
+        {
+          "time_utc": "2026-12-10T21:00:34.000Z",
+          "date_jst": "2026-12-11",
+          "signature": "4QMdX3qSwXum4xuRsehkZdkMCVTdkbDiU9dhfmgnzPqMCZPcQraDj6jCh5vLhiRpszmbEAdBaN5Juum1wbSTc4dy",
+          "block_time": 1796936434,
+          "payer": "7PVToVBASYgo7c7BfqdditPgud1xnDrSpCgCBaQyL6tY",
+          "amount_atomic": "20000",
+          "fee_lamports": 10001,
+          "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+          "sol_usd": 57.29,
+          "fee_payer_role": "facilitator",
+          "product": "jin_movers",
+          "product_source": "seller_log:seller"
+        },
+        {
+          "time_utc": "2026-12-11T01:02:10.000Z",
+          "date_jst": "2026-12-11",
+          "signature": "2j2yw31FPNWVnFFMh78XsZj22v6cRf1NMgku7cLYZAcfGRt7vEiQfR3HXvD96BeQ1rvCyfdpyu2En24hLBDFFp9E",
+          "block_time": 1796950930,
+          "payer": "EA4HvnPVhnatfuUu2PMhpN3hGA96eSQ3nJGXCF63YeTp",
+          "amount_atomic": "5000",
+          "fee_lamports": 10001,
+          "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+          "sol_usd": 57.29,
+          "fee_payer_role": "facilitator",
+          "product": "other",
+          "product_source": "amount"
+        },
+        {
+          "time_utc": "2026-12-11T06:44:30.000Z",
+          "date_jst": "2026-12-11",
+          "signature": "W8U7GYYigAEQZ17AcfwQJwstFp4dpcSdtebkxZv7TUgpcJTFXPwxvur75otGvrASu3s2si7JF1vxoGxqJzZbpFD",
+          "block_time": 1796971470,
+          "payer": "3eFBBizUyY8cRknjvMvgGuNGxAwwc2fY37crDzJtFvcx",
+          "amount_atomic": "5000",
+          "fee_lamports": 10001,
+          "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+          "sol_usd": 57.29,
+          "fee_payer_role": "facilitator",
+          "product": "other",
+          "product_source": "amount"
+        },
+        {
+          "time_utc": "2026-12-11T06:44:46.000Z",
+          "date_jst": "2026-12-11",
+          "signature": "4QKL9wumaLiDaBk7GWbrz2Yzopj7nbiFwsfG5F4PBq9mBEnuPy13u9L3cvW3eWFYz81XPvYRG7xChLXTGVJQTg52",
+          "block_time": 1796971486,
+          "payer": "3eFBBizUyY8cRknjvMvgGuNGxAwwc2fY37crDzJtFvcx",
+          "amount_atomic": "1000",
+          "fee_lamports": 10001,
+          "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+          "sol_usd": 57.29,
+          "fee_payer_role": "facilitator",
+          "product": "osd",
+          "product_source": "amount"
+        },
+        {
+          "time_utc": "2026-12-11T06:44:56.000Z",
+          "date_jst": "2026-12-11",
+          "signature": "5TH736dFZVNZHubWc6RtTGtDZtiwTK8DwabtfiALe27EgRNVMC4kFZUc2F7c75KLMtZePmugLxzEidVE3GbYWd7c",
+          "block_time": 1796971496,
+          "payer": "3eFBBizUyY8cRknjvMvgGuNGxAwwc2fY37crDzJtFvcx",
+          "amount_atomic": "1000",
+          "fee_lamports": 10001,
+          "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+          "sol_usd": 57.29,
+          "fee_payer_role": "facilitator",
+          "product": "osd",
+          "product_source": "amount"
+        },
+        {
+          "time_utc": "2026-12-11T06:45:06.000Z",
+          "date_jst": "2026-12-11",
+          "signature": "3TH87JZJ16pos3eEkr15KwwtfKyLAQ7TTgm6imbrhaz7n9nMipnuziMHvRLuH25er48JzxBQQqeJmkvuTmCvuZFC",
+          "block_time": 1796971506,
+          "payer": "3eFBBizUyY8cRknjvMvgGuNGxAwwc2fY37crDzJtFvcx",
+          "amount_atomic": "10000",
+          "fee_lamports": 10001,
+          "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+          "sol_usd": 57.29,
+          "fee_payer_role": "facilitator",
+          "product": "osd",
+          "product_source": "seller_log_exclusion:jin"
+        },
+        {
+          "time_utc": "2026-12-11T06:45:13.000Z",
+          "date_jst": "2026-12-11",
+          "signature": "51ZWLgXhrQ4FdXqcmdgwZ1RDzi6oia3bEdjvEMUNoXuVT5v4zAfrB2fS9E6LWY7wjp4M8mr6fjamEDmwCu2FVZU4",
+          "block_time": 1796971513,
+          "payer": "3eFBBizUyY8cRknjvMvgGuNGxAwwc2fY37crDzJtFvcx",
+          "amount_atomic": "5000",
+          "fee_lamports": 10001,
+          "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+          "sol_usd": 57.29,
+          "fee_payer_role": "facilitator",
+          "product": "other",
+          "product_source": "amount"
+        }
+      ],
+      "sol_usd": {
+        "usd": 57.29,
+        "source": "binance SOLUSDC 1d close (UTC)"
+      },
+      "seller_log": [
+        {
+          "tx_signature": "4QMdX3qSwXum4xuRsehkZdkMCVTdkbDiU9dhfmgnzPqMCZPcQraDj6jCh5vLhiRpszmbEAdBaN5Juum1wbSTc4dy",
+          "endpoint": "https://jin.x402jp.com/api/jin/movers",
+          "amount": "20000",
+          "time_utc": "2026-12-10T21:00:34.840Z",
+          "source": "seller"
+        }
+      ],
+      "seller_log_complete": "jin"
+    },
+    "card": {
+      "calls": [
+        {
+          "time_utc": "2026-12-11T07:10:30.000Z",
+          "date_jst": "2026-12-11",
+          "token_id": "none",
+          "payer_id": null,
+          "route_id": null,
+          "outcome": "no_route",
+          "verify": "skipped",
+          "settle": "skipped",
+          "credits": 0,
+          "latency_ms": 0,
+          "upstream_latency_ms": null,
+          "upstream_tx": null,
+          "upstream_network": null,
+          "card_topup": false,
+          "upstream_status": null,
+          "upstream_error": null
+        }
+      ],
+      "sales": null,
+      "nvm_purchases": null,
+      "nvm": null
+    },
+    "latency": [
+      {
+        "entry": "usdc",
+        "item": "series",
+        "ts": "2026-12-11T10:54:20.616Z",
+        "skipped": "PROBE_SOLANA_SECRET_KEY 未設定"
+      }
+    ]
+  }
+}
