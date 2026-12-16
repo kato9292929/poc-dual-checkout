@@ -14,7 +14,7 @@
     "own_wallets_version": 12,
     "external_buyers_version": 2
   },
-  "generated_at": "2026-12-15T15:24:48.825Z",
+  "generated_at": "2026-12-16T09:30:01.344Z",
   "sources": {
     "page": "ok",
     "sol_usd": "ok",
@@ -207,8 +207,8 @@
         "seller_fee_usd": 0,
         "seller_fee_usd_per_tx": 0,
         "seller_fee_rate": 0,
-        "facilitator_fee_usd": 0.001107,
-        "facilitator_fee_rate": 0.0369,
+        "facilitator_fee_usd": 0.001097,
+        "facilitator_fee_rate": 0.0366,
         "fee_by_payer": {
           "seller": {
             "txs": 0,
@@ -218,7 +218,7 @@
           "facilitator": {
             "txs": 2,
             "lamports": 20002,
-            "usd": 0.001107
+            "usd": 0.001097
           },
           "buyer": {
             "txs": 0,
@@ -341,7 +341,7 @@
           "amount_atomic": "20000",
           "fee_lamports": 10001,
           "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-          "sol_usd": 55.34,
+          "sol_usd": 54.84,
           "fee_payer_role": "facilitator",
           "product": "jin_movers",
           "product_source": "seller_log:seller"
@@ -355,14 +355,14 @@
           "amount_atomic": "10000",
           "fee_lamports": 10001,
           "fee_payer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-          "sol_usd": 55.34,
+          "sol_usd": 54.84,
           "fee_payer_role": "facilitator",
           "product": "jin_series",
           "product_source": "seller_log:seller"
         }
       ],
       "sol_usd": {
-        "usd": 55.34,
+        "usd": 54.84,
         "source": "binance SOLUSDC 1d close (UTC)"
       },
       "seller_log": [
